@@ -1,0 +1,33 @@
+== Installation
+
+=== ibus-libzhuyin dependencies
+
+* ibus
+* libzhuyin
+
+=== Build & Install libzhuyin 
+Download libzhuyin source from http://sourceforge.net/projects/libzhuyin/files/libzhuyin/[SourceForge]
+
+```
+ $ tar zxvf libzhuyin-xx.tar.gz
+ $ cd libzhuyin-xx
+ $ ./autogen.sh --prefix=/usr
+ $ make
+ $ sudo make install
+```
+
+* The 'xx' is a version number.
+
+=== Build & Install ibus-libzhuyin
+Download ibus-libzhuyin source from http://sourceforge.net/projects/libzhuyin/files/ibus-libzhuyin/[SourceForge]
+
+```
+ $ tar zxvf ibus-libzhuyin-xx.tar.gz
+ $ cd ibus-libzhuyin-xx
+ $ ./autogen.sh --prefix=/usr
+ $ make
+ $ sudo make install
+```
+
+* The 'xx' is a version number.
+* The '/usr' directory is ibus prefix directory.
